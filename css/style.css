@@ -38,7 +38,7 @@ body {
 
 
 a {
-    color: #d8d8d8;
+    color: #d89e00;
     font-weight: bold;
     font-size:x-large;
 }
@@ -48,7 +48,8 @@ a:visited {
 }
 
 a:hover, a:focus {
-    color: #ddc565;
+    color: #cfa900;
+    text-shadow: #ffd3a9 2px 0 10px ;
 }
 
 .logo {
